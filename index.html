@@ -1,0 +1,1612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ICORE Business & Consultancy Services — Integrated Consultancy Solutions</title>
+<meta name="description" content="ICORE Business & Consultancy Services (Private) Limited — corporate, business registration, compliance, research, MEAL, project management and institutional development consultancy in Pakistan.">
+<meta name="keywords" content="company registration Pakistan, SECP compliance, NGO registration, EAD MoU, PCP certification, MEAL, research consultancy, institutional development">
+<meta property="og:title" content="ICORE Business & Consultancy Services (Private) Limited">
+<meta property="og:description" content="Empowering Businesses. Strengthening Institutions. Advancing Development.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#17365D; --blue:#1F4E79; --teal:#0F8B8D; --teal-bright:#14B8B8; --teal-light:#E6F4F4;
+  --gold:#C9A227; --ink:#1a1f2b; --grey:#5a6478; --line:#e3e8ef; --bg:#ffffff; --off:#f7f9fc;
+  --radius:14px; --radius-lg:20px;
+  --shadow:0 4px 24px rgba(23,54,93,.08); --shadow-lg:0 16px 48px rgba(23,54,93,.16);
+  --shadow-glow:0 0 40px rgba(15,139,141,.35);
+  --max:1240px;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --ease-spring:cubic-bezier(.34,1.56,.64,1);
+  --ease-smooth:cubic-bezier(.65,0,.35,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden;cursor:default}
+img{max-width:100%;display:block}
+a{color:var(--blue);text-decoration:none;transition:color .2s}
+a:hover{color:var(--teal)}
+.container{max-width:var(--max);margin:0 auto;padding:0 28px}
+h1,h2,h3,h4{line-height:1.18;color:var(--navy);font-weight:800;letter-spacing:-.02em}
+h1{font-size:clamp(2.2rem,5vw,3.8rem)}
+h2{font-size:clamp(1.7rem,3.4vw,2.7rem);margin-bottom:.6em}
+h3{font-size:1.25rem}
+p{color:var(--grey);margin-bottom:1em}
+.lead{font-size:1.18rem;color:var(--grey);line-height:1.7}
+.eyebrow{font-size:.76rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:1rem;display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:24px;height:2px;background:var(--teal);display:inline-block}
+.serif{font-family:'Playfair Display',serif;font-weight:700;font-style:italic;color:var(--teal)}
+
+/* ===== CURSOR GLOW ===== */
+#cursorGlow{position:fixed;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(15,139,141,.12),transparent 70%);pointer-events:none;z-index:1;transition:transform .15s ease-out;will-change:transform;mix-blend-mode:multiply}
+@media(hover:none){#cursorGlow{display:none}}
+
+/* ===== SKIP LINK ===== */
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:12px 20px;z-index:9999;transition:left .2s}
+.skip:focus{left:12px;top:12px}
+
+/* ===== SCROLL PROGRESS ===== */
+#progress{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,var(--teal),var(--teal-bright),var(--gold));z-index:2000;transition:width .08s linear;box-shadow:0 0 12px rgba(15,139,141,.7)}
+
+/* ===== PRELOADER ===== */
+#preloader{position:fixed;inset:0;background:var(--navy);z-index:99999;display:grid;place-items:center;transition:opacity .6s var(--ease),visibility .6s}
+#preloader.done{opacity:0;visibility:hidden}
+.pre-content{text-align:center}
+.pre-mark{width:80px;height:80px;border-radius:20px;background:linear-gradient(135deg,var(--teal),var(--blue));display:grid;place-items:center;color:#fff;font-weight:900;font-size:2rem;margin:0 auto 24px;animation:prePulse 1.4s ease-in-out infinite;box-shadow:0 0 60px rgba(15,139,141,.5)}
+@keyframes prePulse{0%,100%{transform:scale(1);box-shadow:0 0 60px rgba(15,139,141,.5)}50%{transform:scale(1.08);box-shadow:0 0 90px rgba(15,139,141,.8)}}
+.pre-bar{width:200px;height:3px;background:rgba(255,255,255,.15);border-radius:3px;overflow:hidden;margin:0 auto}
+.pre-bar-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--teal),var(--teal-bright));animation:preLoad 1.4s var(--ease) forwards}
+@keyframes preLoad{0%{width:0%}100%{width:100%}}
+.pre-text{color:rgba(255,255,255,.7);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;margin-top:16px}
+
+/* ===== ANNOUNCEMENT MARQUEE ===== */
+.announce{background:linear-gradient(90deg,var(--navy),var(--blue),var(--navy));color:#fff;font-size:.82rem;padding:9px 0;overflow:hidden;white-space:nowrap;position:relative}
+.announce-track{display:inline-block;padding-left:100%;animation:marquee 32s linear infinite}
+.announce-track span{display:inline-block;padding:0 2.5rem;opacity:.94}
+.announce-track span::before{content:"◆";color:var(--teal-bright);margin-right:.7rem;font-size:.55rem;vertical-align:middle}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-100%)}}
+.announce:hover .announce-track{animation-play-state:paused}
+
+/* ===== HEADER ===== */
+header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.85);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s,background .3s}
+header.scrolled{border-bottom-color:var(--line);box-shadow:0 8px 32px rgba(23,54,93,.08);background:rgba(255,255,255,.95)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.brand{display:flex;align-items:center;gap:13px;font-weight:900;color:var(--navy);font-size:1.3rem;letter-spacing:-.03em;transition:transform .3s var(--ease)}
+.brand:hover{transform:scale(1.04)}
+.brand-mark{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--navy),var(--blue));display:grid;place-items:center;color:#fff;font-weight:900;font-size:1.08rem;position:relative;overflow:hidden;box-shadow:0 4px 16px rgba(23,54,93,.3)}
+.brand-mark::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%);transform:translateX(-100%);animation:shine 4s ease-in-out infinite}
+@keyframes shine{0%,70%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+.brand small{display:block;font-size:.6rem;font-weight:500;color:var(--grey);letter-spacing:.08em;text-transform:uppercase;margin-top:-2px}
+.menu{display:flex;align-items:center;gap:2px;list-style:none}
+.menu a{padding:10px 15px;font-size:.9rem;font-weight:500;color:var(--ink);border-radius:10px;transition:background .2s,color .2s;position:relative}
+.menu a:hover,.menu a.active{background:var(--off);color:var(--navy)}
+.menu a.active::after{content:"";position:absolute;bottom:3px;left:50%;transform:translateX(-50%);width:18px;height:2px;background:var(--teal);border-radius:2px;animation:navDot .35s var(--ease-spring)}
+@keyframes navDot{from{width:0;opacity:0}to{width:18px;opacity:1}}
+.menu .cta-btn{margin-left:10px}
+
+/* ===== BUTTONS ===== */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:12px;font-weight:600;font-size:.92rem;border:1.5px solid transparent;cursor:pointer;transition:all .3s var(--ease);font-family:inherit;position:relative;overflow:hidden;will-change:transform}
+.btn::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.3) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s var(--ease)}
+.btn:hover::before{transform:translateX(120%)}
+.btn-primary{background:var(--navy);color:#fff;box-shadow:0 4px 16px rgba(23,54,93,.2)}
+.btn-primary:hover{background:var(--blue);color:#fff;transform:translateY(-3px);box-shadow:0 12px 32px rgba(23,54,93,.3)}
+.btn-outline{border-color:var(--navy);color:var(--navy);background:transparent}
+.btn-outline:hover{background:var(--navy);color:#fff;transform:translateY(-3px);box-shadow:0 12px 32px rgba(23,54,93,.2)}
+.btn-teal{background:var(--teal);color:#fff;box-shadow:0 4px 16px rgba(15,139,141,.25)}
+.btn-teal:hover{background:var(--teal-bright);color:#fff;transform:translateY(-3px);box-shadow:0 12px 32px rgba(15,139,141,.35)}
+.btn-sm{padding:10px 18px;font-size:.85rem}
+.btn-lg{padding:16px 32px;font-size:1rem}
+
+/* ===== DROPDOWN ===== */
+.has-drop{position:relative}
+.drop{position:absolute;top:100%;left:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-lg);padding:12px;min-width:300px;display:none;list-style:none;margin-top:8px;opacity:0;transform:translateY(10px) scale(.98);transform-origin:top left;transition:opacity .25s var(--ease),transform .25s var(--ease)}
+.has-drop:hover .drop{display:block;opacity:1;transform:translateY(0) scale(1)}
+.drop::before{content:"";position:absolute;top:-6px;left:24px;width:12px;height:12px;background:#fff;border-left:1px solid var(--line);border-top:1px solid var(--line);transform:rotate(45deg)}
+.drop a{display:block;padding:10px 14px;font-size:.88rem;border-radius:8px;transition:background .15s,transform .2s,padding-left .2s}
+.drop a:hover{background:var(--teal-light);transform:translateX(4px);padding-left:18px}
+
+/* ===== HERO ===== */
+.hero{background:linear-gradient(140deg,#0d2440 0%,var(--navy) 30%,var(--blue) 70%,#2a5f8f 100%);color:#fff;padding:120px 0 100px;position:relative;overflow:hidden;min-height:640px;isolation:isolate}
+#heroCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.6}
+.hero-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.6;mix-blend-mode:screen}
+.orb-1{width:540px;height:540px;background:radial-gradient(circle,rgba(15,139,141,.9),transparent 70%);top:-160px;right:-120px;animation:float1 16s ease-in-out infinite}
+.orb-2{width:420px;height:420px;background:radial-gradient(circle,rgba(20,184,184,.7),transparent 70%);bottom:-140px;left:-100px;animation:float2 20s ease-in-out infinite}
+.orb-3{width:340px;height:340px;background:radial-gradient(circle,rgba(201,162,39,.35),transparent 70%);top:35%;left:30%;animation:float3 24s ease-in-out infinite}
+@keyframes float1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-50px,60px) scale(1.15)}}
+@keyframes float2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(60px,-50px) scale(1.1)}}
+@keyframes float3{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(-70px,40px) scale(1.15)}66%{transform:translate(50px,-60px) scale(.9)}}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 40%,black 15%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 50% 40%,black 15%,transparent 70%);z-index:1}
+.hero .container{position:relative;z-index:3}
+.hero .eyebrow{color:var(--teal-bright);opacity:0;animation:fadeUp .7s var(--ease) .2s forwards}
+.hero h1{color:#fff;max-width:900px;opacity:0;animation:fadeUp .9s var(--ease) .4s forwards;font-weight:900}
+.hero h1 .highlight{background:linear-gradient(135deg,var(--teal-bright),#7fe3e3);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;display:inline-block}
+.hero .typewriter{display:inline-block;border-right:3px solid var(--teal-bright);animation:blink 1s step-end infinite}
+@keyframes blink{50%{border-color:transparent}}
+.hero-sub{color:rgba(255,255,255,.9);font-size:1.18rem;max-width:780px;margin-top:1.4rem;opacity:0;animation:fadeUp .9s var(--ease) .6s forwards;line-height:1.7}
+.hero-actions{display:flex;gap:16px;margin-top:2.4rem;flex-wrap:wrap;opacity:0;animation:fadeUp .9s var(--ease) .8s forwards}
+.hero .btn-primary{background:#fff;color:var(--navy)}
+.hero .btn-primary:hover{background:var(--teal-light);color:var(--navy)}
+.hero .btn-outline{border-color:rgba(255,255,255,.6);color:#fff}
+.hero .btn-outline:hover{background:#fff;color:var(--navy)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:4rem;padding-top:2.4rem;border-top:1px solid rgba(255,255,255,.15);opacity:0;animation:fadeUp .9s var(--ease) 1s forwards}
+.hero-stat strong{display:block;font-size:2.2rem;font-weight:900;color:#fff;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.hero-stat strong .suffix{color:var(--teal-bright)}
+.hero-stat span{font-size:.85rem;color:rgba(255,255,255,.72);display:block;margin-top:8px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:translateY(0)}}
+
+/* ===== SCROLL INDICATOR ===== */
+.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:4;color:rgba(255,255,255,.6);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:10px;animation:fadeIn 1s 1.5s backwards}
+.scroll-hint .mouse{width:22px;height:36px;border:2px solid rgba(255,255,255,.5);border-radius:12px;position:relative}
+.scroll-hint .mouse::after{content:"";position:absolute;top:6px;left:50%;transform:translateX(-50%);width:3px;height:8px;background:var(--teal-bright);border-radius:2px;animation:scrollDot 1.8s ease-in-out infinite}
+@keyframes scrollDot{0%{opacity:1;transform:translate(-50%,0)}70%{opacity:0;transform:translate(-50%,12px)}100%{opacity:0}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+/* ===== SECTIONS ===== */
+section{padding:100px 0;position:relative}
+.section-head{max-width:820px;margin-bottom:3.4rem}
+.section-head p{font-size:1.08rem}
+.bg-off{background:var(--off)}
+.bg-navy{background:var(--navy);color:#fff}
+.bg-navy h2,.bg-navy h3{color:#fff}
+.bg-navy p{color:rgba(255,255,255,.82)}
+
+/* ===== SCROLL REVEAL ===== */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-50px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal-left.visible{opacity:1;transform:translateX(0)}
+.reveal-right{opacity:0;transform:translateX(50px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal-right.visible{opacity:1;transform:translateX(0)}
+.reveal-scale{opacity:0;transform:scale(.92);transition:opacity .8s var(--ease),transform .8s var(--ease-spring)}
+.reveal-scale.visible{opacity:1;transform:scale(1)}
+.reveal-rotate{opacity:0;transform:rotate(-3deg) translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal-rotate.visible{opacity:1;transform:rotate(0) translateY(0)}
+.stagger>*{opacity:0;transform:translateY(34px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.stagger.visible>*{opacity:1;transform:translateY(0)}
+.stagger.visible>*:nth-child(1){transition-delay:.05s}
+.stagger.visible>*:nth-child(2){transition-delay:.13s}
+.stagger.visible>*:nth-child(3){transition-delay:.21s}
+.stagger.visible>*:nth-child(4){transition-delay:.29s}
+.stagger.visible>*:nth-child(5){transition-delay:.37s}
+.stagger.visible>*:nth-child(6){transition-delay:.45s}
+.stagger.visible>*:nth-child(7){transition-delay:.53s}
+.stagger.visible>*:nth-child(8){transition-delay:.61s}
+
+/* ===== CARDS ===== */
+.grid{display:grid;gap:24px}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.grid-4{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:transform .4s var(--ease),border-color .3s,box-shadow .4s var(--ease);display:flex;flex-direction:column;position:relative;overflow:hidden;transform-style:preserve-3d;will-change:transform}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--teal),var(--teal-bright),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.card::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(15,139,141,.08),transparent 40%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{border-color:var(--teal);box-shadow:var(--shadow-lg);transform:translateY(-8px)}
+.card:hover::before{transform:scaleX(1)}
+.card:hover::after{opacity:1}
+.card .icon{width:52px;height:52px;border-radius:12px;background:var(--teal-light);display:grid;place-items:center;margin-bottom:20px;color:var(--teal);font-size:1.4rem;font-weight:800;transition:transform .5s var(--ease-spring),background .3s,color .3s;position:relative}
+.card:hover .icon{transform:scale(1.15) rotate(-8deg);background:var(--teal);color:#fff}
+.card h3{margin-bottom:10px}
+.card p{font-size:.94rem;margin-bottom:16px;flex:1}
+.card .link{font-weight:600;font-size:.9rem;color:var(--teal);display:inline-flex;align-items:center;gap:6px}
+.card .link::after{content:"→";transition:transform .3s var(--ease)}
+.card:hover .link::after{transform:translateX(6px)}
+
+/* ===== PRACTICE AREAS ===== */
+.practice{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.practice-card{background:#fff;border-radius:var(--radius-lg);padding:40px;border-left:5px solid var(--teal);box-shadow:var(--shadow);transition:transform .4s var(--ease),box-shadow .4s;position:relative;overflow:hidden}
+.practice-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.practice-card::after{content:"";position:absolute;bottom:-80px;right:-80px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(15,139,141,.1),transparent 70%);transition:transform .6s var(--ease)}
+.practice-card:hover::after{transform:scale(1.8)}
+.practice-card h3{font-size:1.45rem;margin-bottom:12px}
+.practice-card ul{list-style:none;margin-top:18px;position:relative;z-index:1}
+.practice-card li{padding:8px 0 8px 28px;position:relative;color:var(--grey);font-size:.94rem;transition:transform .25s var(--ease),color .25s}
+.practice-card li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:700}
+.practice-card li:hover{transform:translateX(6px);color:var(--navy)}
+
+/* ===== PILLS ===== */
+.pills{display:flex;flex-wrap:wrap;gap:12px}
+.pill{background:#fff;border:1px solid var(--line);padding:11px 20px;border-radius:100px;font-size:.9rem;font-weight:500;color:var(--navy);transition:transform .35s var(--ease-spring),border-color .25s,background .25s,box-shadow .3s}
+.pill:hover{border-color:var(--teal);background:var(--teal-light);transform:translateY(-4px) scale(1.05);box-shadow:0 8px 20px rgba(15,139,141,.18)}
+
+/* ===== PROCESS TIMELINE ===== */
+.timeline{position:relative;padding-left:48px}
+.timeline::before{content:"";position:absolute;left:15px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.timeline-progress{position:absolute;left:15px;top:8px;width:2px;background:linear-gradient(180deg,var(--teal),var(--teal-bright));height:0;transition:height 1.5s var(--ease);box-shadow:0 0 12px rgba(15,139,141,.5)}
+.timeline.visible .timeline-progress{height:calc(100% - 16px)}
+.timeline-item{position:relative;padding-bottom:36px;opacity:0;transform:translateX(-20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.timeline.visible .timeline-item{opacity:1;transform:translateX(0)}
+.timeline.visible .timeline-item:nth-child(2){transition-delay:.15s}
+.timeline.visible .timeline-item:nth-child(3){transition-delay:.3s}
+.timeline.visible .timeline-item:nth-child(4){transition-delay:.45s}
+.timeline.visible .timeline-item:nth-child(5){transition-delay:.6s}
+.timeline.visible .timeline-item:nth-child(6){transition-delay:.75s}
+.timeline-item::before{content:"";position:absolute;left:-41px;top:4px;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid var(--teal);z-index:2;transition:transform .4s var(--ease-spring),background .3s,box-shadow .3s}
+.timeline-item:hover::before{transform:scale(1.3);background:var(--teal);box-shadow:0 0 0 6px rgba(15,139,141,.15)}
+.timeline-item h4{font-size:1.05rem;margin-bottom:6px;color:var(--navy)}
+.timeline-item p{font-size:.93rem;margin:0}
+
+/* ===== STEPS (old style kept) ===== */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 26px 26px;position:relative;transition:transform .4s var(--ease),border-color .3s,box-shadow .4s}
+.step:hover{transform:translateY(-8px);border-color:var(--teal);box-shadow:var(--shadow-lg)}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-16px;left:26px;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--teal-bright));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;transition:transform .5s var(--ease-spring),background .3s;box-shadow:0 4px 12px rgba(15,139,141,.3)}
+.step:hover::before{transform:scale(1.2) rotate(-10deg);background:var(--navy)}
+
+/* ===== WHY ===== */
+.why-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.why-item{display:flex;gap:16px;background:#fff;padding:22px;border-radius:var(--radius);border:1px solid var(--line);transition:transform .35s var(--ease),border-color .25s,box-shadow .35s}
+.why-item:hover{transform:translateX(8px);border-color:var(--teal);box-shadow:var(--shadow)}
+.why-item .tick{flex-shrink:0;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--teal-bright));color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;transition:transform .5s var(--ease-spring)}
+.why-item:hover .tick{transform:scale(1.2) rotate(360deg)}
+.why-item p{margin:0;font-size:.94rem;color:var(--ink);font-weight:500}
+
+/* ===== TESTIMONIAL SLIDER ===== */
+.testimonials{background:linear-gradient(140deg,#0d2440,var(--navy),var(--blue));color:#fff;padding:100px 0;position:relative;overflow:hidden}
+.testimonials::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,rgba(15,139,141,.25),transparent 50%),radial-gradient(circle at 80% 70%,rgba(201,162,39,.12),transparent 50%)}
+.testimonials .container{position:relative;z-index:1}
+.testimonials h2{color:#fff}
+.testimonials p{color:rgba(255,255,255,.82)}
+.slider{position:relative;max-width:900px;margin:0 auto;padding:0 60px}
+.slides{overflow:hidden;border-radius:var(--radius-lg)}
+.slides-track{display:flex;transition:transform .7s var(--ease-smooth)}
+.slide{min-width:100%;padding:56px 48px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius-lg);backdrop-filter:blur(10px);text-align:center}
+.slide .quote-mark{font-family:'Playfair Display',serif;font-size:4rem;color:var(--teal-bright);line-height:.5;margin-bottom:24px;display:block;opacity:.7}
+.slide blockquote{font-family:'Playfair Display',serif;font-size:1.35rem;font-style:italic;color:#fff;line-height:1.5;margin-bottom:24px}
+.slide .author{font-weight:700;color:#fff;font-size:.98rem}
+.slide .role{font-size:.85rem;color:rgba(255,255,255,.7);margin-top:4px}
+.slider-btn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#fff;cursor:pointer;display:grid;place-items:center;font-size:1.2rem;transition:all .3s var(--ease);backdrop-filter:blur(10px)}
+.slider-btn:hover{background:var(--teal);border-color:var(--teal);transform:translateY(-50%) scale(1.1)}
+.slider-btn.prev{left:0}
+.slider-btn.next{right:0}
+.slider-dots{display:flex;justify-content:center;gap:10px;margin-top:28px}
+.slider-dot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.3);border:none;cursor:pointer;transition:all .3s var(--ease);padding:0}
+.slider-dot.active{background:var(--teal-bright);width:32px;border-radius:5px}
+
+/* ===== TRUST BAR ===== */
+.trust-bar{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:32px 0;overflow:hidden}
+.trust-track{display:flex;gap:64px;animation:trustScroll 30s linear infinite;width:max-content}
+.trust-track:hover{animation-play-state:paused}
+@keyframes trustScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.trust-item{display:flex;align-items:center;gap:12px;font-weight:600;color:var(--navy);font-size:.95rem;white-space:nowrap;opacity:.85}
+.trust-item::before{content:"✦";color:var(--teal);font-size:1.1rem}
+
+/* ===== CTA BAND ===== */
+.cta-band{background:linear-gradient(135deg,#0d2440,var(--navy),var(--blue));color:#fff;border-radius:var(--radius-lg);padding:64px 56px;text-align:center;position:relative;overflow:hidden}
+.cta-band::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,rgba(15,139,141,.4),transparent 50%),radial-gradient(circle at 80% 70%,rgba(201,162,39,.15),transparent 50%);animation:ctaShift 12s ease-in-out infinite}
+@keyframes ctaShift{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.15)}}
+.cta-band h2{color:#fff;position:relative;font-size:clamp(1.6rem,3vw,2.4rem)}
+.cta-band p{color:rgba(255,255,255,.88);max-width:640px;margin:0 auto 2rem;position:relative;font-size:1.08rem}
+.cta-band .btn{position:relative}
+.cta-band .btn-primary{background:#fff;color:var(--navy)}
+.cta-band .btn-primary:hover{background:var(--teal-light);color:var(--navy)}
+.cta-band .btn-outline{border-color:rgba(255,255,255,.6);color:#fff}
+.cta-band .btn-outline:hover{background:#fff;color:var(--navy)}
+
+/* ===== PAGE HEAD ===== */
+.page-head{background:linear-gradient(140deg,#0d2440,var(--navy),var(--blue));color:#fff;padding:88px 0 76px;position:relative;overflow:hidden}
+.page-head::after{content:"";position:absolute;right:-120px;top:-120px;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(15,139,141,.35),transparent 70%);animation:float2 18s ease-in-out infinite}
+.page-head::before{content:"";position:absolute;left:-100px;bottom:-100px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.15),transparent 70%);animation:float1 20s ease-in-out infinite}
+.page-head .container{position:relative;z-index:1}
+.page-head h1{color:#fff;font-size:clamp(1.9rem,3.8vw,2.8rem)}
+.page-head p{color:rgba(255,255,255,.85);max-width:740px;margin-top:.8rem;font-size:1.08rem}
+.breadcrumb{font-size:.84rem;color:rgba(255,255,255,.65);margin-bottom:16px}
+.breadcrumb a{color:rgba(255,255,255,.85)}
+
+/* ===== SERVICE CATALOGUE ===== */
+.svc-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:18px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;transition:transform .35s var(--ease),border-color .25s,box-shadow .35s;position:relative;overflow:hidden}
+.svc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--teal),var(--teal-bright));transform:scaleY(0);transform-origin:top;transition:transform .4s var(--ease)}
+.svc:hover{border-color:var(--teal);box-shadow:var(--shadow);transform:translateY(-4px)}
+.svc:hover::before{transform:scaleY(1)}
+.svc h4{font-size:1rem;margin-bottom:8px;color:var(--navy)}
+.svc p{font-size:.88rem;margin:0;color:var(--grey);line-height:1.6}
+.svc .num{font-size:.72rem;font-weight:800;color:var(--teal);letter-spacing:.1em;display:block;margin-bottom:6px}
+
+/* ===== SECTOR TABS ===== */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.tab{padding:11px 20px;border-radius:10px;border:none;background:transparent;font-family:inherit;font-size:.9rem;font-weight:600;color:var(--grey);cursor:pointer;transition:all .3s var(--ease);position:relative}
+.tab:hover{color:var(--navy);background:var(--off)}
+.tab.active{color:#fff;background:var(--navy);box-shadow:0 4px 16px rgba(23,54,93,.25)}
+.tab-panel{display:none;animation:tabIn .5s var(--ease)}
+.tab-panel.active{display:block}
+@keyframes tabIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+
+/* ===== TABLE ===== */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th{background:var(--navy);color:#fff;text-align:left;padding:16px 20px;font-weight:600;font-size:.88rem;letter-spacing:.02em}
+td{padding:16px 20px;border-bottom:1px solid var(--line);color:var(--grey);vertical-align:top;transition:background .2s}
+tr:last-child td{border-bottom:none}
+tr:nth-child(even) td{background:var(--off)}
+tbody tr{transition:transform .25s var(--ease)}
+tbody tr:hover td{background:var(--teal-light)}
+
+/* ===== FAQ ===== */
+.faq{border:1px solid var(--line);border-radius:12px;margin-bottom:14px;background:#fff;overflow:hidden;transition:border-color .25s,box-shadow .35s}
+.faq:hover{border-color:var(--teal);box-shadow:var(--shadow)}
+.faq summary{padding:20px 24px;font-weight:600;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:1rem;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.4rem;color:var(--teal);font-weight:400;transition:transform .35s var(--ease);flex-shrink:0}
+.faq[open] summary::after{transform:rotate(45deg)}
+.faq .faq-body{padding:0 24px 22px;color:var(--grey);font-size:.94rem;line-height:1.7;animation:faqOpen .35s var(--ease)}
+@keyframes faqOpen{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:translateY(0)}}
+
+/* ===== FORMS ===== */
+.form-wrap{background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);padding:40px;box-shadow:var(--shadow-lg);position:relative}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+.field label{font-size:.86rem;font-weight:600;color:var(--navy)}
+.field label .req{color:#c0392b}
+.field input,.field select,.field textarea{padding:12px 15px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;font-size:.94rem;color:var(--ink);background:#fff;transition:border-color .2s,box-shadow .2s,transform .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 4px rgba(15,139,141,.12);transform:translateY(-1px)}
+.field textarea{resize:vertical;min-height:120px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.87rem;color:var(--grey);grid-column:1/-1}
+.consent input{margin-top:3px;accent-color:var(--teal);width:16px;height:16px}
+.form-note{background:var(--teal-light);border-radius:10px;padding:15px 18px;font-size:.84rem;color:var(--blue);grid-column:1/-1;margin-top:4px;line-height:1.6}
+.form-success{display:none;background:#e8f7ee;border:1px solid #9ed9b4;color:#1b6b3a;padding:20px;border-radius:10px;margin-top:18px;font-size:.94rem}
+.form-success.show{display:block;animation:faqOpen .45s var(--ease)}
+
+/* ===== FOOTER ===== */
+footer{background:linear-gradient(160deg,#0d2440,var(--navy));color:rgba(255,255,255,.78);padding:72px 0 32px;font-size:.9rem;position:relative;overflow:hidden}
+footer::before{content:"";position:absolute;top:-120px;right:-120px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(15,139,141,.18),transparent 70%)}
+footer::after{content:"";position:absolute;bottom:-140px;left:-100px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.1),transparent 70%)}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:44px;margin-bottom:48px;position:relative;z-index:1}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:18px;letter-spacing:.02em}
+footer ul{list-style:none}
+footer li{margin-bottom:10px}
+footer a{color:rgba(255,255,255,.78);transition:color .2s,transform .2s;display:inline-block}
+footer a:hover{color:var(--teal-bright);transform:translateX(4px)}
+.foot-brand p{color:rgba(255,255,255,.7);font-size:.88rem;margin-top:16px;max-width:340px;line-height:1.7}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.83rem;color:rgba(255,255,255,.6);position:relative;z-index:1}
+.foot-bottom a{color:rgba(255,255,255,.72)}
+.placeholder{color:#ffd166;font-weight:600;font-size:.8rem}
+
+/* ===== PAGE TRANSITION ===== */
+#main{animation:pageIn .5s var(--ease)}
+@keyframes pageIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+
+/* ===== BACK TO TOP ===== */
+#toTop{position:fixed;bottom:30px;right:30px;width:52px;height:52px;border-radius:50%;background:var(--navy);color:#fff;border:none;cursor:pointer;display:grid;place-items:center;font-size:1.3rem;box-shadow:var(--shadow-lg);opacity:0;transform:translateY(24px) scale(.8);pointer-events:none;transition:opacity .3s,transform .45s var(--ease-spring),background .25s;z-index:900}
+#toTop.show{opacity:1;transform:translateY(0) scale(1);pointer-events:auto}
+#toTop:hover{background:var(--teal);transform:translateY(-5px) scale(1.08)}
+
+/* ===== FLOATING WHATSAPP ===== */
+#waFloat{position:fixed;bottom:30px;left:30px;width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,#25D366,#128C7E);color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(37,211,102,.45);z-index:900;font-size:1.6rem;animation:waPulse 2.4s ease-in-out infinite;transition:transform .35s var(--ease-spring)}
+#waFloat:hover{transform:scale(1.15) rotate(8deg);color:#fff}
+@keyframes waPulse{0%,100%{box-shadow:0 10px 28px rgba(37,211,102,.45),0 0 0 0 rgba(37,211,102,.5)}50%{box-shadow:0 10px 28px rgba(37,211,102,.45),0 0 0 18px rgba(37,211,102,0)}}
+
+/* ===== SECTION DIVIDER ===== */
+.section-head .eyebrow{position:relative}
+.section-head .eyebrow::before{transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
+.reveal.visible .eyebrow::before{transform:scaleX(1)}
+
+/* ===== FLOATING SHAPES ===== */
+.float-shape{position:absolute;pointer-events:none;opacity:.5}
+.float-shape svg{width:100%;height:100%}
+
+/* ===== REDUCED MOTION ===== */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .reveal,.reveal-left,.reveal-right,.reveal-scale,.reveal-rotate,.stagger>*{opacity:1!important;transform:none!important}
+  .hero .eyebrow,.hero h1,.hero-sub,.hero-actions,.hero-stats{opacity:1!important;animation:none!important}
+  #preloader{display:none}
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:1000px){
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .practice{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .menu{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:18px;border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);gap:6px;max-height:calc(100vh - 78px);overflow-y:auto}
+  .menu.open{display:flex;animation:menuIn .35s var(--ease)}
+  @keyframes menuIn{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+  .menu a{padding:14px 16px}
+  .menu .cta-btn{margin:10px 0 0;text-align:center;justify-content:center}
+  .hamburger{display:block}
+  .drop{position:static;box-shadow:none;border:none;padding:0 0 0 16px;margin:0;display:block;min-width:0;opacity:1;transform:none}
+  .drop::before{display:none}
+  .has-drop:hover .drop{display:block}
+  .form-grid{grid-template-columns:1fr}
+  section{padding:68px 0}
+  .hero{padding:80px 0 68px;min-height:auto}
+  .cta-band{padding:40px 26px}
+  .slider{padding:0 48px}
+  .slide{padding:36px 24px}
+  .slide blockquote{font-size:1.1rem}
+  #waFloat{width:52px;height:52px;font-size:1.4rem;bottom:22px;left:22px}
+  #toTop{bottom:22px;right:22px;width:46px;height:46px}
+  .timeline{padding-left:40px}
+  .timeline-item::before{left:-33px}
+}
+@media(max-width:600px){
+  .container{padding:0 20px}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:16px}
+  .hero-stat strong{font-size:1.7rem}
+  .slider{padding:0 36px}
+  .slider-btn{width:36px;height:36px;font-size:1rem}
+}
+@media(max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .slider{padding:0 28px}
+}
+</style>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <div class="pre-content">
+    <div class="pre-mark">IC</div>
+    <div class="pre-bar"><div class="pre-bar-fill"></div></div>
+    <div class="pre-text">ICORE</div>
+  </div>
+</div>
+
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress"></div>
+<div id="cursorGlow"></div>
+
+<!-- ANNOUNCEMENT MARQUEE -->
+<div class="announce" aria-hidden="true">
+  <div class="announce-track">
+    <span>Pakistan-wide consultancy support</span>
+    <span>Corporate, Business &amp; Development Services</span>
+    <span>Company Formation • SECP Compliance • Taxation Facilitation</span>
+    <span>NGO / NPO Registration • EAD &amp; PCP Support</span>
+    <span>Research • MEAL • Project Management</span>
+    <span>Institutional Development • Capacity Building</span>
+  </div>
+</div>
+
+<header id="header">
+  <div class="container nav">
+    <a href="#/" class="brand" aria-label="ICORE home">
+      <span class="brand-mark">IC</span>
+      <span>ICORE<small>Business &amp; Consultancy</small></span>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="menu" id="menu">
+      <li><a href="#/" data-route="/">Home</a></li>
+      <li><a href="#/about" data-route="/about">About</a></li>
+      <li class="has-drop">
+        <a href="#/services" data-route="/services">Services ▾</a>
+        <ul class="drop">
+          <li><a href="#/services/corporate">Corporate &amp; Business</a></li>
+          <li><a href="#/services/ngo">NGO / NPO &amp; Institutional</a></li>
+          <li><a href="#/services/research">Research &amp; MEAL</a></li>
+          <li><a href="#/services/development">Project &amp; Development</a></li>
+          <li><a href="#/services/enterprise">Business &amp; Enterprise</a></li>
+          <li><a href="#/services/training">Training &amp; Capacity Building</a></li>
+          <li><a href="#/services/digital">Digital / MIS / GIS</a></li>
+        </ul>
+      </li>
+      <li><a href="#/sectors" data-route="/sectors">Sectors</a></li>
+      <li><a href="#/approach" data-route="/approach">Our Approach</a></li>
+      <li><a href="#/insights" data-route="/insights">Insights</a></li>
+      <li><a href="#/contact" class="btn btn-primary btn-sm cta-btn">Request a Consultation</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main"></main>
+
+<a id="waFloat" href="#/contact" aria-label="WhatsApp ICORE" title="Chat with ICORE">💬</a>
+<button id="toTop" aria-label="Back to top" title="Back to top">↑</button>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand" style="color:#fff">
+          <span class="brand-mark">IC</span>
+          <span style="color:#fff">ICORE<small style="color:rgba(255,255,255,.6)">Business &amp; Consultancy</small></span>
+        </div>
+        <p>Institute for Corporate, Organizational Research and Enterprise Development. Integrated solutions for business, institutional development, research and enterprise.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#/services/corporate">Corporate &amp; Business</a></li>
+          <li><a href="#/services/ngo">NGO / NPO Support</a></li>
+          <li><a href="#/services/research">Research &amp; MEAL</a></li>
+          <li><a href="#/services/development">Development Programmes</a></li>
+          <li><a href="#/services/training">Training &amp; Capacity</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#/about">About ICORE</a></li>
+          <li><a href="#/approach">Our Approach</a></li>
+          <li><a href="#/sectors">Sectors</a></li>
+          <li><a href="#/insights">Insights &amp; Resources</a></li>
+          <li><a href="#/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Email: <span class="placeholder">[TO BE CONFIRMED]</span></li>
+          <li>Phone: <span class="placeholder">[TO BE CONFIRMED]</span></li>
+          <li>WhatsApp: <span class="placeholder">[TO BE CONFIRMED]</span></li>
+          <li>Office: <span class="placeholder">[TO BE CONFIRMED]</span></li>
+          <li>Hours: Mon–Fri, 9:00–18:00 PKT</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ICORE Business &amp; Consultancy Services (Private) Limited. All rights reserved.</span>
+      <span>
+        <a href="#/privacy">Privacy Policy</a> &nbsp;·&nbsp;
+        <a href="#/terms">Terms of Use</a> &nbsp;·&nbsp;
+        <a href="#/disclaimer">Disclaimer</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   ICORE — Ultra-Rich Animated Router
+   ============================================================ */
+const app = document.getElementById('main');
+
+/* ---------- Shared components ---------- */
+const CTA = (title, text, primary, secondary) => `
+  <section class="bg-off">
+    <div class="container">
+      <div class="cta-band reveal-scale">
+        <h2>${title}</h2>
+        <p>${text}</p>
+        <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;position:relative">
+          <a class="btn btn-primary btn-lg" href="${primary.href}">${primary.label}</a>
+          ${secondary ? `<a class="btn btn-outline btn-lg" href="${secondary.href}">${secondary.label}</a>` : ''}
+        </div>
+      </div>
+    </div>
+  </section>`;
+
+const pageHead = (crumb, title, sub) => `
+  <div class="page-head">
+    <div class="container">
+      <div class="breadcrumb"><a href="#/">Home</a> / ${crumb}</div>
+      <h1>${title}</h1>
+      ${sub ? `<p>${sub}</p>` : ''}
+    </div>
+  </div>`;
+
+/* ---------- HOME ---------- */
+const Home = () => `
+<section class="hero">
+  <canvas id="heroCanvas"></canvas>
+  <div class="hero-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="hero-grid"></div>
+  </div>
+  <div class="container">
+    <div class="eyebrow">Business • Corporate • Research • Development</div>
+    <h1>Integrated Consultancy Solutions for <span class="highlight"><span class="typewriter" id="typewriter">Businesses</span></span> and Institutions</h1>
+    <p class="hero-sub">ICORE Business &amp; Consultancy Services (Private) Limited brings corporate and business support together with organizational research and development consultancy. We assist businesses, companies, NGOs, NPOs, institutions and development partners with registration facilitation, compliance support, research, MEAL, project management and institutional strengthening.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary btn-lg" href="#/services">Explore Our Services</a>
+      <a class="btn btn-outline btn-lg" href="#/contact">Request a Consultation</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong><span class="counter" data-target="25">0</span><span class="suffix">+</span></strong><span>Service Areas</span></div>
+      <div class="hero-stat"><strong><span class="counter" data-target="2">0</span></strong><span>Practice Areas</span></div>
+      <div class="hero-stat"><strong><span class="counter" data-target="9">0</span></strong><span>Sectors Served</span></div>
+      <div class="hero-stat"><strong><span class="counter" data-target="100">0</span><span class="suffix">%</span></strong><span>Client Focus</span></div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <div class="mouse"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<div class="trust-bar">
+  <div class="trust-track">
+    <span class="trust-item">Corporate Formation</span>
+    <span class="trust-item">SECP Compliance</span>
+    <span class="trust-item">Taxation Facilitation</span>
+    <span class="trust-item">NGO / NPO Registration</span>
+    <span class="trust-item">EAD &amp; PCP Support</span>
+    <span class="trust-item">Research &amp; Assessments</span>
+    <span class="trust-item">MEAL &amp; TPM</span>
+    <span class="trust-item">Project Management</span>
+    <span class="trust-item">Capacity Building</span>
+    <span class="trust-item">MIS &amp; GIS</span>
+    <span class="trust-item">Corporate Formation</span>
+    <span class="trust-item">SECP Compliance</span>
+    <span class="trust-item">Taxation Facilitation</span>
+    <span class="trust-item">NGO / NPO Registration</span>
+    <span class="trust-item">EAD &amp; PCP Support</span>
+    <span class="trust-item">Research &amp; Assessments</span>
+    <span class="trust-item">MEAL &amp; TPM</span>
+    <span class="trust-item">Project Management</span>
+    <span class="trust-item">Capacity Building</span>
+    <span class="trust-item">MIS &amp; GIS</span>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Two Practice Areas</div>
+      <h2>Corporate confidence. <span class="serif">Institutional strength.</span></h2>
+      <p>ICORE operates across two complementary practice areas, serving businesses and institutions with equal clarity and professionalism.</p>
+    </div>
+    <div class="practice stagger">
+      <div class="practice-card">
+        <h3>Corporate &amp; Business Services</h3>
+        <p>Support for business establishment, company registration facilitation, SECP-related corporate documentation, tax-related processes and regulatory compliance.</p>
+        <ul>
+          <li>Company formation &amp; incorporation support</li>
+          <li>SECP compliance &amp; secretarial support</li>
+          <li>Taxation, FBR &amp; provincial revenue facilitation</li>
+          <li>NGO / NPO / trust &amp; society registration</li>
+          <li>EAD &amp; PCP application support</li>
+          <li>IP, PSEB, import/export, labour &amp; social security</li>
+        </ul>
+        <a class="btn btn-outline btn-sm" style="margin-top:20px" href="#/services/corporate">Explore Corporate Services</a>
+      </div>
+      <div class="practice-card" style="border-left-color:var(--blue)">
+        <h3>Development &amp; Institutional Consultancy</h3>
+        <p>Research, assessments, MEAL, project and programme support, governance, capacity building and organizational development.</p>
+        <ul>
+          <li>Baseline, midline &amp; endline studies</li>
+          <li>MEAL frameworks &amp; third-party monitoring</li>
+          <li>Field surveys &amp; data collection</li>
+          <li>Programme &amp; project management</li>
+          <li>Organizational development &amp; governance</li>
+          <li>Proposal writing &amp; resource mobilization</li>
+        </ul>
+        <a class="btn btn-outline btn-sm" style="margin-top:20px" href="#/services/research">Explore Development Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-off">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Featured Services</div>
+      <h2>What we do</h2>
+      <p>A structured portfolio covering corporate, compliance, research, MEAL, project management and institutional development.</p>
+    </div>
+    <div class="grid grid-4 stagger">
+      ${[
+        ['Company Formation & Corporate Support','Incorporation documentation, name reservation, MOA/AOA coordination and business-structure advisory.','#/services/corporate','01'],
+        ['Taxation & Regulatory Compliance Facilitation','NTN, income tax, sales tax, withholding and provincial revenue compliance support.','#/services/corporate','02'],
+        ['NGO, NPO, Charity & Trust Support','Legal-form selection, registration facilitation, governance and compliance.','#/services/ngo','03'],
+        ['EAD & PCP Application Support','MoU documentation, foreign contribution facilitation and certification readiness.','#/services/ngo','04'],
+        ['Research, Surveys & Assessments','Baseline, midline, endline, needs, institutional and feasibility studies.','#/services/research','05'],
+        ['Monitoring, Evaluation, Accountability & Learning','MEAL frameworks, indicators, TPM, evaluations and learning reviews.','#/services/research','06'],
+        ['Project Management & Development Consultancy','Project design, cycle management, stakeholder coordination and closure.','#/services/development','07'],
+        ['Organizational Development & Capacity Building','Capacity assessments, governance, policies, HR systems and training.','#/services/training','08']
+      ].map(([t,d,h,n])=>`
+        <a class="card" href="${h}" style="text-decoration:none" data-tilt>
+          <div class="icon">${n}</div>
+          <h3 style="font-size:1.05rem">${t}</h3>
+          <p>${d}</p>
+          <span class="link">Learn more</span>
+        </a>`).join('')}
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Who We Serve</div>
+      <h2>Built for businesses and institutions</h2>
+    </div>
+    <div class="pills stagger">
+      ${['Businesses and SMEs','Startups and entrepreneurs','NGOs, INGOs and NPOs','Trusts, foundations and societies','Government and public institutions','Donors and development partners','Education, health and research institutions'].map(x=>`<span class="pill">${x}</span>`).join('')}
+    </div>
+  </div>
+</section>
+
+<section class="bg-off">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">How We Work</div>
+      <h2>A clear, process-led engagement</h2>
+      <p>Every engagement follows a structured journey from initial enquiry to follow-up support.</p>
+    </div>
+    <div class="timeline reveal">
+      <div class="timeline-progress"></div>
+      <div class="timeline-item"><h4>Understand</h4><p>We understand your requirement and identify the relevant service.</p></div>
+      <div class="timeline-item"><h4>Review</h4><p>We review the applicable process, eligibility and documentation requirements.</p></div>
+      <div class="timeline-item"><h4>Agree</h4><p>We agree the scope, deliverables, timeline and professional fees in writing.</p></div>
+      <div class="timeline-item"><h4>Deliver</h4><p>We provide consultancy, documentation and facilitation support.</p></div>
+      <div class="timeline-item"><h4>Communicate</h4><p>We keep you informed and hand over work products or application status.</p></div>
+      <div class="timeline-item"><h4>Follow Up</h4><p>We provide agreed follow-up and compliance support.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Why ICORE</div>
+      <h2>What sets us apart</h2>
+    </div>
+    <div class="why-list stagger">
+      ${[
+        'Integrated corporate and development-sector service portfolio.',
+        'Practical support tailored to the client\'s legal form and requirements.',
+        'Research-informed and structured consultancy approach.',
+        'Clear scope, communication and documentation.',
+        'Commitment to confidentiality, professional ethics and regulatory boundaries.'
+      ].map(x=>`<div class="why-item"><div class="tick">✓</div><p>${x}</p></div>`).join('')}
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="container">
+    <div class="section-head reveal" style="text-align:center;margin-left:auto;margin-right:auto">
+      <div class="eyebrow" style="justify-content:center">What clients say</div>
+      <h2>Trusted by businesses and institutions</h2>
+    </div>
+    <div class="slider reveal-scale" id="testimonialSlider">
+      <button class="slider-btn prev" aria-label="Previous">‹</button>
+      <button class="slider-btn next" aria-label="Next">›</button>
+      <div class="slides">
+        <div class="slides-track" id="slidesTrack">
+          <div class="slide">
+            <span class="quote-mark">"</span>
+            <blockquote>ICORE made our company registration process clear and structured. Every step was explained and documented professionally.</blockquote>
+            <div class="author">Business Owner</div>
+            <div class="role">SME, Lahore</div>
+          </div>
+          <div class="slide">
+            <span class="quote-mark">"</span>
+            <blockquote>The research and MEAL support was rigorous and evidence-based. The team understood our programme context deeply.</blockquote>
+            <div class="author">Programme Manager</div>
+            <div class="role">Development Organization</div>
+          </div>
+          <div class="slide">
+            <span class="quote-mark">"</span>
+            <blockquote>Clear scope, transparent communication and professional documentation. Exactly what we needed for our NGO compliance.</blockquote>
+            <div class="author">Executive Director</div>
+            <div class="role">NGO, Islamabad</div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-dots" id="sliderDots"></div>
+    </div>
+  </div>
+</section>
+
+${CTA(
+  'Have a business, registration or development consultancy requirement?',
+  'Tell us what you need and our team will help identify the appropriate next steps.',
+  {href:'#/contact', label:'Send an Enquiry'},
+  {href:'#/contact', label:'Contact ICORE'}
+)}
+`;
+
+/* ---------- ABOUT ---------- */
+const About = () => `
+${pageHead('About', 'About ICORE', 'Institute for Corporate, Organizational Research and Enterprise Development')}
+<section>
+  <div class="container">
+    <div class="grid grid-2" style="align-items:start">
+      <div class="reveal-left">
+        <span class="tag">Who we are</span>
+        <h2 style="margin-bottom:1rem">A multidisciplinary consultancy and professional services company</h2>
+        <p class="lead">ICORE Business &amp; Consultancy Services (Private) Limited is built around the integration of corporate and business support with organizational research and enterprise development.</p>
+        <p>The company's proposed service portfolio supports clients through business establishment and regulatory processes, organizational strengthening, research and evidence generation, project and programme management, monitoring and evaluation, training and technical assistance.</p>
+        <p>The name ICORE stands for <strong>Institute for Corporate, Organizational Research and Enterprise Development</strong>. Each element reflects the company's intended professional direction: corporate services, organizational effectiveness, evidence-based research and sustainable enterprise development.</p>
+      </div>
+      <div class="grid stagger" style="gap:18px">
+        <div class="card" style="border-left:4px solid var(--teal)">
+          <h3 style="font-size:1.1rem">Vision</h3>
+          <p style="margin:0">To become a trusted professional consultancy company known for helping businesses, enterprises and institutions strengthen their systems, improve performance and contribute to sustainable development.</p>
+        </div>
+        <div class="card" style="border-left:4px solid var(--blue)">
+          <h3 style="font-size:1.1rem">Mission</h3>
+          <p style="margin:0">To provide reliable, practical and evidence-informed business and consultancy services by combining corporate knowledge, organizational research, technical expertise and development-sector understanding.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-off">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Our Values</div>
+      <h2>What we stand for</h2>
+    </div>
+    <div class="grid grid-3 stagger">
+      ${[
+        ['Integrity','Professional ethics and integrity guide every engagement.'],
+        ['Accountability','Transparency in scope, communication and delivery.'],
+        ['Quality','Evidence-based practice and quality assurance.'],
+        ['Client Focus','Collaboration and responsiveness to client needs.'],
+        ['Learning','Innovation, learning and continuous improvement.'],
+        ['Compliance','Respect for applicable laws and professional standards.']
+      ].map(([t,d])=>`<div class="card" data-tilt><h3>${t}</h3><p style="margin:0">${d}</p></div>`).join('')}
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Our Approach</div>
+      <h2>Understanding first. <span class="serif">Delivery with clarity.</span></h2>
+    </div>
+    <div class="grid grid-2 stagger">
+      <div class="card">
+        <h3>How we begin</h3>
+        <p>We begin by understanding the client's objective, legal or institutional context and expected results. We then agree on the scope, documentation, responsibilities, timelines and deliverables before providing professional support.</p>
+      </div>
+      <div class="card">
+        <h3>How we protect</h3>
+        <p>We aim to communicate clearly, protect client information and work within applicable legal and professional requirements. Confidentiality and professional ethics are central to every engagement.</p>
+      </div>
+    </div>
+    <div class="mt-2 reveal" style="margin-top:2rem">
+      <a class="btn btn-primary btn-lg" href="#/approach">See the full client journey</a>
+    </div>
+  </div>
+</section>
+
+${CTA('Ready to work with ICORE?','Tell us about your requirement and we will identify the appropriate next steps.',{href:'#/contact',label:'Contact ICORE'},{href:'#/services',label:'Explore Services'})}
+`;
+
+/* ---------- SERVICES DATA ---------- */
+const servicesData = [
+  {slug:'corporate', title:'Corporate & Business Services', desc:'Formation, compliance, taxation and regulatory facilitation for businesses and companies.', items:[
+    ['Company Formation & Business Registration','Name reservation, incorporation documentation, private limited, public limited, LLPs, partnership firms, sole proprietorships, AOPs, MOA/AOA coordination.'],
+    ['SECP Corporate Compliance & Secretarial Support','Annual returns, statutory filings, director/CEO/shareholder changes, share capital amendments, resolutions, minutes, statutory registers, restructuring.'],
+    ['Taxation, FBR & Provincial Revenue Support','NTN and tax registration, income tax return preparation, withholding tax, federal and provincial sales tax (SRB, PRA, KPRA, BRA).'],
+    ['Intellectual Property & Trademark Facilitation','Trademark search and application, renewals, assignments, copyright, patent and industrial design support.'],
+    ['PSEB, IT/ITeS & Digital Business Registration','PSEB registration, software-house registration, startup and freelancer setup guidance.'],
+    ['Import, Export, PSW & Chamber Support','Importer/exporter registration, PSW account and trade documentation, customs paperwork, chamber membership.'],
+    ['DNFBP, AML/CFT & Regulatory Compliance','DNFBP registration facilitation, AML/CFT policy development, risk assessments, due diligence documentation, training.'],
+    ['Labour, EOBI & Social Security','EOBI registration, SESSI and provincial social security, labour department documentation, employment records.']
+  ]},
+  {slug:'ngo', title:'NGO / NPO & Institutional Services', desc:'Legal-form selection, registration, governance and compliance support for non-profits.', items:[
+    ['NGO, NPO, INGO, Charity, Trust & Society Support','Consultancy on legal forms, registration facilitation, renewals, amendments, filings, governance and institutional systems.'],
+    ['EAD — MoU & Foreign Contribution Facilitation','Understanding EAD procedures, preparing applications, MoU documentation, project information, work plans, declarations and supporting records.'],
+    ['PCP Certification Readiness & Application Support','Documentation, governance and financial-management readiness, self-assessment, application preparation and evidence compilation.'],
+    ['Charity Commission & Provincial Compliance','Provincial charity commission registrations, renewals, reporting and compliance according to jurisdiction.'],
+    ['Organizational Development & Governance','Capacity assessments, strategic planning, board support, policies, HR systems, structures and sustainability planning.']
+  ]},
+  {slug:'research', title:'Research & MEAL', desc:'Evidence generation, monitoring, evaluation and learning for development programmes.', items:[
+    ['Research, Assessments & Evaluation','Baseline, midline, endline and end-term studies, needs assessments, institutional assessments, feasibility studies, market and socioeconomic research, impact evaluations.'],
+    ['MEAL & Third-Party Monitoring','MEAL frameworks, theories of change, logframes, indicators, results frameworks, monitoring tools, independent verification, TPM, feedback mechanisms, learning reviews.'],
+    ['Field Surveys & Data Collection','Household, community, beneficiary and establishment surveys; KII, FGD and in-depth interviews; questionnaire design; field team training; KoboToolbox, ODK; back-checks and QA.'],
+    ['Digital Transformation, MIS, GIS & Data Management','MIS and database consultancy, digital data collection, dashboards, data cleaning, statistical analysis, GIS and mapping, information management.']
+  ]},
+  {slug:'development', title:'Project & Development Consultancy', desc:'Programme design, management, resource mobilization and sectoral technical assistance.', items:[
+    ['Development Programme & Project Management','Project design and cycle management, programme planning, stakeholder mapping, community mobilization, risk and sustainability planning, closure and learning.'],
+    ['Proposal Writing, Grants & Resource Mobilization','Concept notes, project proposals, grant applications, donor and CSR funding proposals, opportunity research, budgets, logframes, consortium documentation, donor compliance.'],
+    ['Social Sector, Climate & Environment Consultancy','Education, health, nutrition, WASH, livelihoods, child protection, labour rights, social protection, gender, community development, humanitarian support, climate resilience, DRR.'],
+    ['Government & Public Sector Institutional Consultancy','Institutional assessments, policy review and development, strategic planning, public service delivery assessments, governance and performance frameworks, capacity building.'],
+    ['CSR, ESG, Communication & Knowledge Management','CSR strategy, community investment, ESG advisory, social impact assessments, communication and advocacy, IEC materials, research reports, policy briefs, case studies.']
+  ]},
+  {slug:'enterprise', title:'Business & Enterprise Development', desc:'Business planning, strategy, financial management and enterprise growth.', items:[
+    ['Business, Management & Enterprise Development','Business plans, feasibility and market studies, corporate strategy, startup and SME development, entrepreneurship, process improvement, operational and sustainability planning.'],
+    ['Financial Management & Accounting Support','Bookkeeping, budgeting, cost analysis, grant financial management, payroll, financial records, budget monitoring, internal control reviews, audit preparation coordination.'],
+    ['Procurement, Logistics & Supply Chain','Procurement plans, policies and procedures, RFQ/tender documentation, vendor assessment, supplier management, inventory and asset management, logistics planning.']
+  ]},
+  {slug:'training', title:'Training & Capacity Building', desc:'Training needs, design, delivery and organizational learning.', items:[
+    ['Training, HR & Capacity Building','Training needs assessments, training design and delivery, workshops, seminars, orientations, leadership and management development, HR policies, job descriptions, performance systems, organizational learning.'],
+    ['Organizational Development & Governance','Organizational capacity assessments, strategic and operational planning, governance and board support, policies and procedures, HR systems, organizational structures, internal process improvement.']
+  ]},
+  {slug:'digital', title:'Digital / MIS / GIS', desc:'Information systems, data management and digital transformation.', items:[
+    ['Digital Transformation, MIS, GIS & Data Management','MIS and database consultancy, digital data collection and reporting systems, dashboards and visualization, data cleaning and validation, statistical analysis, GIS and mapping, information management strategies.']
+  ]}
+];
+
+const Services = () => `
+${pageHead('Services','Our Services','A structured portfolio covering corporate, compliance, research, MEAL, project management and institutional development.')}
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Service Catalogue</div>
+      <h2>25+ service areas across <span class="serif">two practice areas</span></h2>
+      <p>Each service group has a dedicated page with overview, scope, process and enquiry. Regulatory and certification decisions are made by the relevant authorities.</p>
+    </div>
+    <div class="grid grid-3 stagger">
+      ${servicesData.map(s=>`
+        <a class="card" href="#/services/${s.slug}" style="text-decoration:none" data-tilt>
+          <div class="icon">◆</div>
+          <h3 style="font-size:1.12rem">${s.title}</h3>
+          <p>${s.desc}</p>
+          <span class="link">View services</span>
+        </a>`).join('')}
+    </div>
+  </div>
+</section>
+${CTA('Not sure which service you need?','Describe your requirement and we will identify the appropriate next steps.',{href:'#/contact',label:'Send an Enquiry'},{href:'#/approach',label:'See Our Approach'})}
+`;
+
+/* ---------- SERVICE DETAIL ---------- */
+const ServiceDetail = (slug) => {
+  const s = servicesData.find(x=>x.slug===slug);
+  if(!s) return `<section><div class="container"><h2>Service not found</h2><p><a href="#/services">Back to services</a></p></div></section>`;
+  return `
+${pageHead(`Services / ${s.title}`, s.title, s.desc)}
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Scope of Services</div>
+      <h2>What this service covers</h2>
+    </div>
+    <div class="svc-list stagger">
+      ${s.items.map(([t,d],i)=>`
+        <div class="svc">
+          <span class="num">${String(i+1).padStart(2,'0')}</span>
+          <h4>${t}</h4>
+          <p>${d}</p>
+        </div>`).join('')}
+    </div>
+  </div>
+</section>
+<section class="bg-off">
+  <div class="container">
+    <div class="grid grid-2 stagger">
+      <div class="card">
+        <h3>Who it is for</h3>
+        <p style="margin:0">Businesses, companies, startups, SMEs, NGOs, NPOs, INGOs, trusts, foundations, societies, government institutions, donors and development partners seeking professional consultancy and facilitation within this service area.</p>
+      </div>
+      <div class="card">
+        <h3>Regulatory note</h3>
+        <p style="margin:0">ICORE provides consultancy, documentation and facilitation support. Relevant government authorities, regulators or certification bodies independently review and decide applications. ICORE does not guarantee approvals or registration outcomes. Fees and timelines depend on scope, complexity, jurisdiction and third-party processing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+${CTA('Discuss this service with ICORE','Share your requirement and we will clarify scope, required information and next steps.',{href:'#/contact',label:'Send an Enquiry'},{href:'#/services',label:'All Services'})}
+`;
+};
+
+/* ---------- SECTORS (with tabs) ---------- */
+const sectorTabs = [
+  {id:'corporate', label:'Corporate & SME', items:[
+    ['Company Formation','Incorporation documentation, legal structure advisory, SECP filing support.'],
+    ['Compliance & Taxation','Annual returns, statutory filings, FBR and provincial revenue facilitation.'],
+    ['Business Planning','Business plans, feasibility studies, market research, strategy.'],
+    ['Enterprise Development','SME growth, process improvement, sustainability planning.']
+  ]},
+  {id:'ngo', label:'NGO / NPO / Civil Society', items:[
+    ['Registration Facilitation','Legal-form selection, registration, renewals and amendments.'],
+    ['Governance & Compliance','Board documentation, policies, charity compliance, institutional systems.'],
+    ['EAD / PCP Support','MoU documentation, foreign contribution facilitation, certification readiness.'],
+    ['Institutional Strengthening','Capacity assessments, strategic planning, sustainability.']
+  ]},
+  {id:'public', label:'Government & Public Sector', items:[
+    ['Institutional Assessments','Organizational and performance assessments.'],
+    ['Policy & Planning','Policy review, development and strategic planning.'],
+    ['Programme Monitoring','M&E frameworks, performance measurement, reporting.'],
+    ['Capacity Building','Training, administrative systems improvement.']
+  ]},
+  {id:'social', label:'Education, Health & WASH', items:[
+    ['Education Research','Education and non-formal education studies, training.'],
+    ['Health & Nutrition','Needs assessments, programme design, monitoring.'],
+    ['WASH','Programme research, evaluation and design.'],
+    ['Institutional Assessments','Education and health institution reviews.']
+  ]},
+  {id:'climate', label:'Climate, Environment & DRR', items:[
+    ['Vulnerability Assessments','Climate and disaster vulnerability analysis.'],
+    ['Resilience Planning','Climate resilience and adaptation planning.'],
+    ['Environmental Documentation','Environmental and social documentation.'],
+    ['DRR Programming','Disaster risk reduction programme support.']
+  ]},
+  {id:'digital', label:'Digital & Information Systems', items:[
+    ['MIS & Databases','Management information systems consultancy.'],
+    ['Data Collection','Digital data collection, KoboToolbox, ODK.'],
+    ['Dashboards & Visualization','Reporting dashboards and data visualization.'],
+    ['GIS & Mapping','Geographic information systems and mapping.']
+  ]}
+];
+
+const Sectors = () => `
+${pageHead('Sectors','Sectors & Thematic Areas','Sector-specific consultancy across corporate, development, public and social sectors.')}
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Thematic Expertise</div>
+      <h2>Explore by sector</h2>
+      <p>Select a sector to see example support areas.</p>
+    </div>
+    <div class="tabs reveal" id="sectorTabs">
+      ${sectorTabs.map((t,i)=>`<button class="tab ${i===0?'active':''}" data-tab="${t.id}">${t.label}</button>`).join('')}
+    </div>
+    ${sectorTabs.map((t,i)=>`
+      <div class="tab-panel ${i===0?'active':''}" data-panel="${t.id}">
+        <div class="svc-list">
+          ${t.items.map(([title,desc])=>`<div class="svc"><h4>${title}</h4><p>${desc}</p></div>`).join('')}
+        </div>
+      </div>`).join('')}
+  </div>
+</section>
+${CTA('Working in a specific sector?','Tell us about your programme or institutional requirement.',{href:'#/contact',label:'Contact ICORE'},{href:'#/services',label:'Explore Services'})}
+`;
+
+/* ---------- APPROACH ---------- */
+const Approach = () => `
+${pageHead('Our Approach','Our Approach & Client Journey','From initial enquiry to follow-up support — a clear, structured engagement.')}
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Client Journey</div>
+      <h2>Seven stages of engagement</h2>
+    </div>
+    <div class="table-wrap reveal-scale">
+      <table>
+        <thead><tr><th>Stage</th><th>What happens</th><th>Client-facing communication</th></tr></thead>
+        <tbody>
+          ${[
+            ['1. Initial enquiry','Client submits form, email or calls.','Enquiry acknowledgement; no automatic promise of acceptance.'],
+            ['2. Initial assessment','Clarify objective, jurisdiction, eligibility, service and deadline.','Request only necessary preliminary information.'],
+            ['3. Scope and proposal','Prepare scope, deliverables, exclusions, timeline assumptions and fee proposal.','Written proposal / engagement letter.'],
+            ['4. Onboarding','Confirm client identity, authority, documents, consent and payment terms.','Secure document checklist and point of contact.'],
+            ['5. Delivery','Provide agreed consultancy, documentation, filing facilitation or technical assignment.','Milestone updates and clarification requests.'],
+            ['6. Review and handover','Share deliverables, submission evidence or status, as applicable.','Handover note and next steps.'],
+            ['7. Follow-up','Provide agreed post-delivery or recurring compliance support.','Reminder / retainer only where contracted.']
+          ].map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+<section class="bg-off">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Quality & Ethics</div>
+      <h2>How we protect your interests</h2>
+    </div>
+    <div class="grid grid-3 stagger">
+      ${[
+        ['Quality Assurance','Structured review of scope, deliverables and documentation before handover.'],
+        ['Ethics & Confidentiality','Client information is protected; engagements follow professional ethics and applicable laws.'],
+        ['Clear Communication','Written scope, milestones and status updates throughout the engagement.']
+      ].map(([t,d])=>`<div class="card" data-tilt><h3>${t}</h3><p style="margin:0">${d}</p></div>`).join('')}
+    </div>
+  </div>
+</section>
+${CTA('Start your engagement','Submit an enquiry with a brief description of your requirement.',{href:'#/contact',label:'Send an Enquiry'},{href:'#/services',label:'Explore Services'})}
+`;
+
+/* ---------- INSIGHTS ---------- */
+const Insights = () => `
+${pageHead('Insights & Resources','Insights & Resources','Guides, regulatory explainers, checklists and development resources.')}
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Resource Centre</div>
+      <h2>Knowledge to support <span class="serif">your decisions</span></h2>
+      <p>Published content is reviewed and dated. Regulatory information is checked against current official sources before publication.</p>
+    </div>
+    <div class="grid grid-3 stagger">
+      ${[
+        ['Choosing a Business Structure','Guide to legal structures for startups and SMEs in Pakistan.'],
+        ['Company Incorporation Checklist','Documents and steps for company registration facilitation.'],
+        ['Annual Compliance Overview','SECP and tax compliance calendar overview.'],
+        ['NGO / NPO Legal Forms','Overview of legal forms for non-profit organizations.'],
+        ['EAD / Foreign Contribution Explainer','Understanding EAD procedures and documentation.'],
+        ['PCP Certification Readiness Guide','Preparation for PCP evaluation and certification.'],
+        ['MEAL Basics','Monitoring, evaluation, accountability and learning fundamentals.'],
+        ['Baseline & Endline Studies','Design and delivery of baseline and endline assessments.'],
+        ['Proposal Development','Concept notes, proposals and resource mobilization.']
+      ].map(([t,d])=>`
+        <div class="card" data-tilt>
+          <span class="tag">Guide</span>
+          <h3 style="font-size:1.05rem">${t}</h3>
+          <p>${d}</p>
+          <span class="link" style="color:var(--grey)">Coming soon</span>
+        </div>`).join('')}
+    </div>
+    <div class="form-note" style="margin-top:2rem;grid-column:1/-1">
+      <strong>Note:</strong> Downloads such as service brochures, company profile, enquiry checklist and capability statement will be published only after approved versions are supplied. No legal or tax advice is published as definitive advice for an individual case.
+    </div>
+  </div>
+</section>
+${CTA('Need a specific resource?','Contact us to request a guide or checklist relevant to your requirement.',{href:'#/contact',label:'Contact ICORE'},{href:'#/services',label:'Explore Services'})}
+`;
+
+/* ---------- CONTACT ---------- */
+const Contact = () => `
+${pageHead('Contact','Contact ICORE','Tell us about your requirement and our team will help identify the appropriate next steps.')}
+<section>
+  <div class="container">
+    <div class="grid grid-2" style="align-items:start">
+      <div class="reveal-left">
+        <h2>Send an enquiry</h2>
+        <p>Use the form to share your requirement. We will acknowledge your enquiry and clarify scope, required information and next steps. No automatic promise of acceptance is made until scope and engagement terms are agreed in writing.</p>
+        <div class="grid stagger" style="gap:16px;margin-top:24px">
+          <div class="card"><h3 style="font-size:1rem">Email</h3><p style="margin:0"><span class="placeholder">[TO BE CONFIRMED]</span></p></div>
+          <div class="card"><h3 style="font-size:1rem">Phone / WhatsApp</h3><p style="margin:0"><span class="placeholder">[TO BE CONFIRMED]</span></p></div>
+          <div class="card"><h3 style="font-size:1rem">Office</h3><p style="margin:0"><span class="placeholder">[TO BE CONFIRMED]</span></p></div>
+          <div class="card"><h3 style="font-size:1rem">Office Hours</h3><p style="margin:0">Monday–Friday, 9:00–18:00 PKT</p></div>
+        </div>
+      </div>
+      <div class="form-wrap reveal-right">
+        <form id="enquiryForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Full name <span class="req">*</span></label>
+              <input id="name" name="name" type="text" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="org">Organization / company name</label>
+              <input id="org" name="org" type="text" autocomplete="organization">
+            </div>
+            <div class="field">
+              <label for="email">Email address <span class="req">*</span></label>
+              <input id="email" name="email" type="email" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="phone">Phone / WhatsApp number</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="city">City and country</label>
+              <input id="city" name="city" type="text" autocomplete="address-level2">
+            </div>
+            <div class="field">
+              <label for="type">Client type</label>
+              <select id="type" name="type">
+                <option value="">Select…</option>
+                <option>Individual</option>
+                <option>Business</option>
+                <option>NGO / NPO</option>
+                <option>INGO</option>
+                <option>Government</option>
+                <option>Donor or Development Partner</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="service">Service category <span class="req">*</span></label>
+              <select id="service" name="service" required>
+                <option value="">Select a service…</option>
+                <option>Company Formation & Business Registration</option>
+                <option>SECP Compliance & Secretarial Support</option>
+                <option>Taxation, FBR & Provincial Revenue</option>
+                <option>NGO / NPO / Trust / Society Registration</option>
+                <option>EAD MoU & Foreign Contribution</option>
+                <option>PCP Certification Readiness</option>
+                <option>Research, Assessments & Evaluation</option>
+                <option>MEAL & Third-Party Monitoring</option>
+                <option>Field Surveys & Data Collection</option>
+                <option>Project & Programme Management</option>
+                <option>Proposal Writing & Resource Mobilization</option>
+                <option>Organizational Development & Governance</option>
+                <option>Training & Capacity Building</option>
+                <option>Business & Enterprise Development</option>
+                <option>Financial Management & Accounting</option>
+                <option>Procurement & Supply Chain</option>
+                <option>Digital / MIS / GIS</option>
+                <option>Social Sector, Climate & Environment</option>
+                <option>Government & Public Sector</option>
+                <option>CSR, ESG & Knowledge Management</option>
+                <option>Other / Not sure</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="desc">Brief description of requirement <span class="req">*</span></label>
+              <textarea id="desc" name="desc" required placeholder="Describe your objective, jurisdiction, deadlines or any relevant context."></textarea>
+            </div>
+            <div class="field full">
+              <label for="contactPref">Preferred contact method</label>
+              <select id="contactPref" name="contactPref">
+                <option value="">Select…</option>
+                <option>Email</option>
+                <option>Phone</option>
+                <option>WhatsApp</option>
+              </select>
+            </div>
+            <div class="consent">
+              <input id="consent" type="checkbox" required>
+              <label for="consent">I consent to be contacted by ICORE regarding this enquiry and acknowledge the <a href="#/privacy">Privacy Policy</a>. <span class="req">*</span></label>
+            </div>
+            <div class="form-note">
+              <strong>Security note:</strong> Do not submit CNICs, tax credentials, passwords or confidential legal/financial documents through this public form. Sensitive documents will be requested through a secure process after initial assessment.
+            </div>
+            <div class="field full">
+              <button type="submit" class="btn btn-primary btn-lg" style="justify-content:center;width:100%">Submit Enquiry</button>
+            </div>
+          </div>
+          <div class="form-success" id="formSuccess">
+            <strong>Thank you.</strong> Your enquiry has been recorded. This demo form does not transmit data — connect it to your backend or form service before launch. ICORE will acknowledge your enquiry and clarify next steps.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+`;
+
+/* ---------- LEGAL PAGES ---------- */
+const Privacy = () => `
+${pageHead('Privacy Policy','Privacy Policy','How ICORE collects, uses, protects and retains information.')}
+<section>
+  <div class="container reveal" style="max-width:820px">
+    <div class="form-note" style="margin-bottom:2rem">
+      <strong>Placeholder notice:</strong> This is a template. ICORE must review and approve the final Privacy Policy with a qualified professional before publishing. Insert confirmed company details, data-protection contact and retention periods.
+    </div>
+    <h2>1. What we collect</h2>
+    <p>When you submit an enquiry, we may collect your name, organization, email address, phone number, city/country, client type, service category, requirement description and preferred contact method. We do not request CNICs, tax credentials, passwords or confidential legal/financial documents through public forms.</p>
+    <h2>2. Why we need it</h2>
+    <p>We use the information to acknowledge your enquiry, assess your requirement, prepare a scope or proposal, communicate with you and provide agreed services.</p>
+    <h2>3. How it is protected</h2>
+    <p>Access is restricted to authorized ICORE personnel. Information is stored securely and handled in line with applicable laws and professional standards.</p>
+    <h2>4. Who can access it</h2>
+    <p>Only authorized ICORE personnel and, where necessary and agreed, engaged professionals supporting the engagement. We do not sell personal information.</p>
+    <h2>5. How long it is retained</h2>
+    <p>Retention periods <span class="placeholder">[TO BE CONFIRMED]</span>. Information is retained only as long as necessary for the purposes described or as required by law.</p>
+    <h2>6. Your rights</h2>
+    <p>You may request access, correction or deletion of your personal information by contacting ICORE at <span class="placeholder">[TO BE CONFIRMED]</span>.</p>
+    <h2>7. Cookies &amp; analytics</h2>
+    <p>If cookies or analytics tools are used, a Cookie Notice will be published and consent obtained where required.</p>
+  </div>
+</section>`;
+
+const Terms = () => `
+${pageHead('Terms of Use','Terms of Use','Terms governing use of the ICORE website.')}
+<section>
+  <div class="container reveal" style="max-width:820px">
+    <div class="form-note" style="margin-bottom:2rem"><strong>Placeholder notice:</strong> ICORE must review and approve the final Terms of Use with a qualified professional before publishing.</div>
+    <h2>1. Acceptance</h2><p>By using this website, you agree to these Terms of Use.</p>
+    <h2>2. Informational purpose</h2><p>Website content is provided for general information only and does not constitute legal, tax, financial or professional advice for any individual case.</p>
+    <h2>3. No guarantee of outcomes</h2><p>Decisions on registrations, certifications, approvals and compliance matters are made by the relevant authorities or certification bodies. ICORE provides consultancy and facilitation within an agreed written scope and does not guarantee approvals or registration outcomes.</p>
+    <h2>4. Intellectual property</h2><p>Website content, branding and materials are the property of ICORE unless otherwise stated. Unauthorized use is prohibited.</p>
+    <h2>5. Third-party links</h2><p>The website may reference official sources and third-party links for convenience. ICORE is not responsible for third-party content.</p>
+    <h2>6. Limitation of liability</h2><p>To the extent permitted by law, ICORE is not liable for any loss arising from reliance on website content.</p>
+    <h2>7. Governing law</h2><p>These terms are governed by the laws of Pakistan.</p>
+  </div>
+</section>`;
+
+const Disclaimer = () => `
+${pageHead('Disclaimer','Disclaimer','Important information about the nature of our services.')}
+<section>
+  <div class="container reveal" style="max-width:820px">
+    <div class="card" style="border-left:4px solid var(--teal);margin-bottom:1.5rem">
+      <h3>Regulatory boundaries</h3>
+      <p>ICORE Business &amp; Consultancy Services (Private) Limited is a multidisciplinary consultancy and professional services company. ICORE is not a government body, regulator, law firm, audit firm or certification authority.</p>
+    </div>
+    <h2>No guarantee of approval</h2>
+    <p>Where ICORE supports registration, certification, EAD/PCP applications or compliance matters, the relevant government authority, regulator or certification body independently reviews and decides applications. ICORE does not guarantee approvals, registrations or certification outcomes.</p>
+    <h2>No definitive legal or tax advice</h2>
+    <p>Website content, guides and resources are general information only and are not definitive legal or tax advice for an individual case. Work requiring qualified professionals is delivered by appropriately qualified practitioners where required.</p>
+    <h2>Third-party information</h2>
+    <p>Regulatory information is checked against current official sources before publication; however, processes and requirements may change. Clients should confirm current requirements with the relevant authority.</p>
+    <h2>Imagery</h2>
+    <p>Imagery used on the website is licensed and does not imply actual ICORE projects unless supplied and approved.</p>
+  </div>
+</section>`;
+
+/* ---------- 404 ---------- */
+const NotFound = () => `
+<section>
+  <div class="container text-center" style="padding:100px 0">
+    <h1>Page not found</h1>
+    <p>The page you are looking for does not exist.</p>
+    <a class="btn btn-primary btn-lg" href="#/">Return to Home</a>
+  </div>
+</section>`;
+
+/* ---------- ROUTER ---------- */
+const routes = {
+  '/': Home,
+  '/about': About,
+  '/services': Services,
+  '/sectors': Sectors,
+  '/approach': Approach,
+  '/insights': Insights,
+  '/contact': Contact,
+  '/privacy': Privacy,
+  '/terms': Terms,
+  '/disclaimer': Disclaimer
+};
+
+let revealObserver = null;
+function initReveal(){
+  if(revealObserver) revealObserver.disconnect();
+  revealObserver = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.classList.add('visible');
+        revealObserver.unobserve(e.target);
+      }
+    });
+  },{threshold:.1,rootMargin:'0px 0px -50px 0px'});
+  document.querySelectorAll('.reveal,.reveal-left,.reveal-right,.reveal-scale,.reveal-rotate,.stagger,.timeline').forEach(el=>{
+    revealObserver.observe(el);
+  });
+}
+
+/* ---------- COUNTER ---------- */
+function initCounters(){
+  const counters = document.querySelectorAll('.counter');
+  if(!counters.length) return;
+  const obs = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        const el = e.target;
+        const target = +el.dataset.target;
+        const dur = 1600;
+        const start = performance.now();
+        const tick = (now)=>{
+          const p = Math.min((now-start)/dur,1);
+          const eased = 1 - Math.pow(1-p,3);
+          el.textContent = Math.round(eased*target);
+          if(p<1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+        obs.unobserve(el);
+      }
+    });
+  },{threshold:.4});
+  counters.forEach(c=>obs.observe(c));
+}
+
+/* ---------- TYPEWRITER ---------- */
+function initTypewriter(){
+  const el = document.getElementById('typewriter');
+  if(!el) return;
+  const words = ['Businesses','Institutions','Enterprises','Organizations','Development Partners'];
+  let wordIdx = 0, charIdx = 0, deleting = false;
+  const tick = ()=>{
+    const word = words[wordIdx];
+    if(!deleting){
+      el.textContent = word.slice(0,++charIdx);
+      if(charIdx === word.length){ deleting = true; return setTimeout(tick,1800); }
+      setTimeout(tick,80);
+    } else {
+      el.textContent = word.slice(0,--charIdx);
+      if(charIdx === 0){ deleting = false; wordIdx = (wordIdx+1)%words.length; return setTimeout(tick,300); }
+      setTimeout(tick,45);
+    }
+  };
+  setTimeout(tick,2500);
+}
+
+/* ---------- HERO PARTICLE CANVAS ---------- */
+function initHeroCanvas(){
+  const canvas = document.getElementById('heroCanvas');
+  if(!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let w, h, particles = [], mouse = {x:-999,y:-999}, raf;
+  const resize = ()=>{
+    w = canvas.width = canvas.offsetWidth;
+    h = canvas.height = canvas.offsetHeight;
+    const count = Math.min(70, Math.floor(w*h/16000));
+    particles = Array.from({length:count},()=>({
+      x:Math.random()*w, y:Math.random()*h,
+      vx:(Math.random()-.5)*.4, vy:(Math.random()-.5)*.4,
+      r:Math.random()*2+.6, a:Math.random()*.5+.2
+    }));
+  };
+  const draw = ()=>{
+    ctx.clearRect(0,0,w,h);
+    particles.forEach(p=>{
+      p.x += p.vx; p.y += p.vy;
+      if(p.x<0||p.x>w) p.vx*=-1;
+      if(p.y<0||p.y>h) p.vy*=-1;
+      const dx = p.x-mouse.x, dy = p.y-mouse.y;
+      const dist = Math.sqrt(dx*dx+dy*dy);
+      if(dist<140){
+        p.x += dx/dist*1.2;
+        p.y += dy/dist*1.2;
+      }
+      ctx.beginPath();
+      ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle = `rgba(127,227,227,${p.a})`;
+      ctx.fill();
+    });
+    for(let i=0;i<particles.length;i++){
+      for(let j=i+1;j<particles.length;j++){
+        const dx = particles[i].x-particles[j].x;
+        const dy = particles[i].y-particles[j].y;
+        const d = Math.sqrt(dx*dx+dy*dy);
+        if(d<110){
+          ctx.beginPath();
+          ctx.moveTo(particles[i].x,particles[i].y);
+          ctx.lineTo(particles[j].x,particles[j].y);
+          ctx.strokeStyle = `rgba(127,227,227,${.12*(1-d/110)})`;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        }
+      }
+    }
+    raf = requestAnimationFrame(draw);
+  };
+  resize();
+  window.addEventListener('resize',resize);
+  canvas.addEventListener('mousemove',e=>{
+    const rect = canvas.getBoundingClientRect();
+    mouse.x = e.clientX-rect.left;
+    mouse.y = e.clientY-rect.top;
+  });
+  canvas.addEventListener('mouseleave',()=>{mouse.x=-999;mouse.y=-999});
+  draw();
+}
+
+/* ---------- TILT CARDS ---------- */
+function initTilt(){
+  document.querySelectorAll('[data-tilt]').forEach(card=>{
+    card.addEventListener('mousemove',e=>{
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX-rect.left;
+      const y = e.clientY-rect.top;
+      const rx = ((y/rect.height)-.5)*-8;
+      const ry = ((x/rect.width)-.5)*8;
+      card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-8px)`;
+      card.style.setProperty('--mx',`${(x/rect.width)*100}%`);
+      card.style.setProperty('--my',`${(y/rect.height)*100}%`);
+    });
+    card.addEventListener('mouseleave',()=>{
+      card.style.transform = '';
+    });
+  });
+}
+
+/* ---------- TESTIMONIAL SLIDER ---------- */
+function initSlider(){
+  const slider = document.getElementById('testimonialSlider');
+  if(!slider) return;
+  const track = document.getElementById('slidesTrack');
+  const slides = track.children;
+  const dotsContainer = document.getElementById('sliderDots');
+  let idx = 0;
+  const total = slides.length;
+  for(let i=0;i<total;i++){
+    const dot = document.createElement('button');
+    dot.className = 'slider-dot' + (i===0?' active':'');
+    dot.setAttribute('aria-label',`Go to slide ${i+1}`);
+    dot.addEventListener('click',()=>go(i));
+    dotsContainer.appendChild(dot);
+  }
+  const go = (n)=>{
+    idx = (n+total)%total;
+    track.style.transform = `translateX(-${idx*100}%)`;
+    [...dotsContainer.children].forEach((d,i)=>d.classList.toggle('active',i===idx));
+  };
+  slider.querySelector('.next').addEventListener('click',()=>go(idx+1));
+  slider.querySelector('.prev').addEventListener('click',()=>go(idx-1));
+  let auto = setInterval(()=>go(idx+1),5500);
+  slider.addEventListener('mouseenter',()=>clearInterval(auto));
+  slider.addEventListener('mouseleave',()=>auto=setInterval(()=>go(idx+1),5500));
+}
+
+/* ---------- SECTOR TABS ---------- */
+function initTabs(){
+  const tabs = document.querySelectorAll('#sectorTabs .tab');
+  if(!tabs.length) return;
+  tabs.forEach(tab=>{
+    tab.addEventListener('click',()=>{
+      tabs.forEach(t=>t.classList.remove('active'));
+      tab.classList.add('active');
+      document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+      const panel = document.querySelector(`.tab-panel[data-panel="${tab.dataset.tab}"]`);
+      if(panel) panel.classList.add('active');
+    });
+  });
+}
+
+/* ---------- CURSOR GLOW ---------- */
+function initCursor(){
+  const glow = document.getElementById('cursorGlow');
+  if(!glow) return;
+  let tx = 0, ty = 0, cx = 0, cy = 0;
+  document.addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY});
+  const loop = ()=>{
+    cx += (tx-cx)*.08;
+    cy += (ty-cy)*.08;
+    glow.style.transform = `translate(${cx-200}px, ${cy-200}px)`;
+    requestAnimationFrame(loop);
+  };
+  loop();
+}
+
+/* ---------- MAGNETIC BUTTONS ---------- */
+function initMagnetic(){
+  document.querySelectorAll('.btn').forEach(btn=>{
+    btn.addEventListener('mousemove',e=>{
+      const rect = btn.getBoundingClientRect();
+      const x = e.clientX-rect.left-rect.width/2;
+      const y = e.clientY-rect.top-rect.height/2;
+      btn.style.transform = `translate(${x*.2}px,${y*.2}px) translateY(-3px)`;
+    });
+    btn.addEventListener('mouseleave',()=>{
+      btn.style.transform = '';
+    });
+  });
+}
+
+/* ---------- RENDER ---------- */
+function render(){
+  const hash = location.hash.replace('#','') || '/';
+  const parts = hash.split('/').filter(Boolean);
+  let html;
+  if(parts[0]==='services' && parts[1]){
+    html = ServiceDetail(parts[1]);
+  } else {
+    const fn = routes['/'+parts.join('/')] || routes['/'+parts[0]] || NotFound;
+    html = fn();
+  }
+  app.innerHTML = html;
+  document.querySelectorAll('[data-route]').forEach(a=>{
+    a.classList.toggle('active', a.dataset.route === '/'+parts.join('/') || a.dataset.route === '/'+parts[0]);
+  });
+  document.getElementById('menu').classList.remove('open');
+  document.getElementById('hamburger').setAttribute('aria-expanded','false');
+  window.scrollTo({top:0,behavior:'instant'});
+  initReveal();
+  initCounters();
+  initTypewriter();
+  initHeroCanvas();
+  initTilt();
+  initSlider();
+  initTabs();
+  initMagnetic();
+  const form = document.getElementById('enquiryForm');
+  if(form){
+    form.addEventListener('submit', e=>{
+      e.preventDefault();
+      if(!form.checkValidity()){ form.reportValidity(); return; }
+      document.getElementById('formSuccess').classList.add('show');
+      form.reset();
+      document.getElementById('formSuccess').scrollIntoView({behavior:'smooth',block:'center'});
+    });
+  }
+}
+
+/* ---------- BOOT ---------- */
+window.addEventListener('hashchange', render);
+window.addEventListener('DOMContentLoaded', ()=>{
+  /* Preloader */
+  const pre = document.getElementById('preloader');
+  window.addEventListener('load', ()=>setTimeout(()=>pre.classList.add('done'), 1400));
+  setTimeout(()=>pre.classList.add('done'), 2000); // fallback
+
+  /* Hamburger */
+  const hamburger = document.getElementById('hamburger');
+  const menu = document.getElementById('menu');
+  hamburger.addEventListener('click', ()=>{
+    menu.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', menu.classList.contains('open'));
+  });
+
+  /* Header + progress + toTop */
+  const header = document.getElementById('header');
+  const progress = document.getElementById('progress');
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', ()=>{
+    const y = window.scrollY;
+    header.classList.toggle('scrolled', y > 10);
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (h > 0 ? (y/h)*100 : 0) + '%';
+    toTop.classList.toggle('show', y > 500);
+  },{passive:true});
+  toTop.addEventListener('click', ()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+  initCursor();
+  render();
+});
+</script>
+</body>
+</html>
